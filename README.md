@@ -2,7 +2,16 @@
 
 ###
 # 💫 About Me:
-👩‍💻 Frontend Developer passionate about building modern web applications.<br>⚛️ Working with React.js, Next.js, JavaScript, and TypeScript.<br>🎨 I enjoy creating clean, responsive, and user-friendly interfaces.<br>🛠️ Currently learning backend development with Node.js and Express.js.<br>🚀 Continuously improving my skills to become  Fullstack Developer.
+
+👩‍💻 Frontend Developer focused on building modern web applications.
+
+⚛️ Working with React.js, Next.js, JavaScript, and modern frontend technologies.
+
+🎨 Passionate about creating clean, responsive, and user-friendly interfaces.
+
+🛠️ Currently learning Full-Stack Development with Node.js, Express.js, and MongoDB.
+
+🚀 Building MERN stack projects to strengthen my backend skills and grow as a Full-Stack Developer.
 
 
 ## 🌐 Socials:
